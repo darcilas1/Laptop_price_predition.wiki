@@ -143,3 +143,19 @@ Usa **n-1 registros para entrenar y 1 para probar**, repitiendo el proceso para 
 - **K-Fold** brinda una estimación más robusta que una sola partición.  
 - **LOOCV** es más preciso pero demasiado lento.  
 - Para este proyecto, **K-Fold** sería la mejor alternativa.  
+
+## 7. Diagrama de flujo
+
+```mermaid
+flowchart TD
+    A[Dataset original] --> B[Limpieza y procesamiento]
+    B --> C[Pipeline de preprocesamiento]
+    C --> D[División Train / Val / Test]
+    D --> E1[kNN]
+    D --> E2[RandomForest]
+    D --> E3[DNN]
+    E1 --> F[Comparación de métricas]
+    E2 --> F
+    E3 --> F
+    F --> G[Modelo seleccionado: RandomForest]
+    G --> H[Predicción en muestra artificial]
