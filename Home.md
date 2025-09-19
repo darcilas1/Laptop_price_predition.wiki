@@ -1,1 +1,3 @@
-Welcome to the Laptop_price_predition wiki!
+# Entrega 2 - Laboratorio de Mahine learning y Deep Learning
+
+## 1. Análisis preliminar:
